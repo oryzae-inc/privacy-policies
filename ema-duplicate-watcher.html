@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<title>ema Duplicate Watcher - プライバシーポリシー</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+  body { font-family: -apple-system, BlinkMacSystemFont, "Hiragino Sans", "Yu Gothic", sans-serif; max-width: 720px; margin: 0 auto; padding: 32px 20px 80px; line-height: 1.8; color: #222; }
+  h1 { font-size: 1.5rem; border-bottom: 2px solid #266284; padding-bottom: 12px; }
+  h2 { font-size: 1.15rem; margin-top: 2em; color: #266284; }
+  .updated { color: #666; font-size: 0.9rem; margin-bottom: 2em; }
+  ul { padding-left: 1.4em; }
+  a { color: #266284; }
+  footer { margin-top: 3em; padding-top: 1em; border-top: 1px solid #ddd; font-size: 0.85rem; color: #666; }
+</style>
+</head>
+<body>
+  <h1>ema Duplicate Watcher プライバシーポリシー</h1>
+  <p class="updated">制定日: 2026年7月20日</p>
+
+  <p>
+    「ema Duplicate Watcher」(以下「本拡張機能」)は、oryzae株式会社(以下「当社」)が
+    社内の ema (ema.oryzae-celebrations.com) 利用メンバー向けに提供する Chrome 拡張機能です。
+    本ポリシーは、本拡張機能が取得・利用する情報について説明します。
+  </p>
+
+  <h2>1. 取得する情報</h2>
+  <ul>
+    <li>
+      <strong>ema API キー(読み取り専用)</strong>: ユーザーが本拡張機能のオプション画面に入力した
+      ema の読み取り専用 API キーを、Chrome の <code>chrome.storage.sync</code> に保存します。
+      このキーはユーザー本人の Google アカウントに同期されるのみで、当社や第三者のサーバーに
+      送信・収集されることはありません。
+    </li>
+    <li>
+      <strong>ema のパーツ・受注データ</strong>: 本拡張機能は、ユーザーが ema を操作した際に、
+      上記 API キーを用いて ema 自身の API (api.ema.oryzae-celebrations.com) からパーツ情報を取得し、
+      重複検知や名前の表記ゆれチェックのためブラウザ内でのみ処理します。
+    </li>
+  </ul>
+
+  <h2>2. 情報の送信先</h2>
+  <p>
+    本拡張機能が通信する先は ema (ema.oryzae-celebrations.com および api.ema.oryzae-celebrations.com) のみです。
+    当社の分析サーバー、第三者サービス、生成 AI API 等への送信は行いません。
+  </p>
+
+  <h2>3. 情報の共有・第三者提供</h2>
+  <p>取得した情報を第三者に提供・販売することはありません。</p>
+
+  <h2>4. データの保存・削除</h2>
+  <p>
+    API キーは <code>chrome.storage.sync</code> に保存されます。削除する場合は、
+    本拡張機能のオプション画面で入力内容を削除するか、本拡張機能をアンインストールしてください。
+  </p>
+
+  <h2>5. 利用対象</h2>
+  <p>本拡張機能は oryzae 社内の ema 利用メンバー向けに限定公開されています。</p>
+
+  <h2>6. お問い合わせ</h2>
+  <ul>
+    <li><a href="mailto:kosuke.shigei@oryzae-inc.com">kosuke.shigei@oryzae-inc.com</a></li>
+    <li><a href="mailto:kanon.muramatsu@oryzae-inc.com">kanon.muramatsu@oryzae-inc.com</a></li>
+  </ul>
+
+  <h2>7. ポリシーの変更</h2>
+  <p>本ポリシーは予告なく変更される場合があります。変更後の内容は本ページに掲載します。</p>
+
+  <footer>
+    oryzae株式会社 &middot; <a href="./">プライバシーポリシー一覧</a>
+  </footer>
+</body>
+</html>
